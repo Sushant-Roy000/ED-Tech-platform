@@ -1,0 +1,165 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #f9f9f9;
+  color: black;
+}
+
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px 0;
+}
+
+
+header {
+    background:url(https://img.freepik.com/free-photo/artistic-blurry-colorful-wallpaper-background_58702-8591.jpg);
+      no-repeat center center;
+  background-size: cover;
+  color: rgb(63, 113, 205);
+  padding: 20px 0;
+}
+
+header .logo {
+  float: left;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+header nav ul {
+  float: right;
+  list-style: none;
+}
+
+header nav ul li {
+  display: inline;
+  margin-left: 20px;
+}
+
+header nav ul li a {
+  color: whitesmoke;
+  text-decoration: none;
+  font-weight: bold;
+}
+header nav ul li a:hover{
+    color: rgb(34, 198, 34);
+}
+
+header::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+
+.hero {
+  background: rgba(56, 78, 98, 0.5);
+  color: #fff;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.hero .btn {
+  background: #fff;
+  color: #3498db;
+  padding: 10px 20px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+
+.features {
+  background: #fff;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.features h3 {
+  font-size: 28px;
+  margin-bottom: 40px;
+}
+
+.feature-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 30px;
+}
+
+.feature {
+  background: #ecf0f1;
+  padding: 20px;
+  border-radius: 8px;
+  width: 30%;
+  min-width: 250px;
+}
+
+.feature h4 {
+  margin-bottom: 10px;
+  color: #00050a;
+}
+
+
+footer {
+   background:url(https://img.freepik.com/free-photo/artistic-blurry-colorful-wallpaper-background_58702-8591.jpg);
+      no-repeat center center;
+  background-size: cover;
+  color: white;
+  padding-top: 50px;
+  
+}
+.container{
+  width: 1140px;
+  margin: auto;
+  display: flex;
+  justify-content: center;
+}
+.footer{
+  width: 33.3%;
+}
+h3{
+  font-size: 28px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+.footer-content p{
+  width: 290px;
+  margin: auto;
+  padding: 7px;
+}
+.footrer-content ul{
+  text-align: left;
+
+  
+}
+.list{
+  padding: 0%;
+
+}
+.list li {
+  width: auto;
+  text-align: center;
+  padding: 7px;
+  position: relative;
+  
+}
